@@ -16,7 +16,7 @@ export const adopt: unique symbol = Symbol('girbind.adopt');
 
 export const abi = native.abi;
 
-// eslint-disable-next-line @typescript-eslint/no-unsafe-function-type
+// oxlint-disable-next-line typescript/no-unsafe-function-type
 type Constructor = Function & { prototype: object };
 
 const classes = new Map<string, Constructor>();

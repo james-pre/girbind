@@ -77,7 +77,7 @@ type Node = Record<string, unknown>;
 
 function attr(node: Node, name: string): string | undefined {
 	const value = node[ATTR + name];
-	// eslint-disable-next-line @typescript-eslint/no-base-to-string
+	// oxlint-disable-next-line typescript/no-base-to-string
 	return value === undefined ? undefined : String(value);
 }
 

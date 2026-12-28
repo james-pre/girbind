@@ -50,7 +50,7 @@ export function connect<T extends Object, S extends keyof SignalMap<T> & string>
 export function connect<T extends Object, S extends string>(
 	target: T,
 	signal: S extends keyof SignalMap<T> ? never : S,
-	handler: (self: T, ...args: any[]) => unknown, // eslint-disable-line @typescript-eslint/no-explicit-any
+	handler: (self: T, ...args: any[]) => unknown, // oxlint-disable-line typescript/no-explicit-any
 	options?: ConnectOptions
 ): number;
 export function connect(

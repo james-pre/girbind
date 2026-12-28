@@ -238,7 +238,7 @@ function cmakeCompile(directory: string, outputDir: string): void {
 	);
 	if (result.status !== 0) {
 		// main.ts treats a thrown number as an exit code.
-		// eslint-disable-next-line @typescript-eslint/only-throw-error
+		// oxlint-disable-next-line typescript/only-throw-error
 		throw typeof result.status === 'number' ? result.status : 1;
 	}
 }
